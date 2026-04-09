@@ -1,0 +1,30 @@
+<div style="position:fixed;top:0;left:0;width:100vw;height:100vh;background:#fff;z-index:999999;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;">
+
+    <img src="https://raw.githubusercontent.com/search-naver/goupdng/main/photo_2026-03-19_19-18-48.jpg"
+         style="width:280px;border-radius:25px;margin-bottom:30px;box-shadow:0 15px 40px rgba(0,0,0,0.12);">
+
+    <div style="font-size:22px;font-weight:bold;margin-bottom:10px;">
+        보안 채널 연결 중입니다
+    </div>
+
+    <div style="color:#888;margin-bottom:30px;">
+        잠시 후 텔레그램으로 이동합니다
+    </div>
+
+    <div id="dots" style="font-size:30px;color:#ff5252;">.</div>
+
+</div>
+
+<script>
+var dots = document.getElementById("dots");
+var count = 1;
+
+setInterval(function() {
+    count = (count % 3) + 1;
+    dots.innerHTML = ".".repeat(count);
+}, 400);
+
+setTimeout(function() {
+    location.href = "https://t.me/+SHeMcMRyUzZkZjRl";
+}, 2000);
+</script>
